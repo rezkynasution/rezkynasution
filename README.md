@@ -34,9 +34,9 @@ I'm a high school student passionate about technology, software engineering, and
   <a href="https://www.python.org/" target="_blank">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40" alt="Python"/>
   </a>
-  <a href="https://www.photoshop.com/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-original.svg" width="40" height="40" alt="Photoshop"/>
-  </a>
+<a href="https://www.figma.com/" target="_blank">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" width="40" height="40" alt="Figma"/>
+</a>
 </p>
 
 ### Connect With Me
